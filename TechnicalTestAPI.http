@@ -1,0 +1,6 @@
+@TestchnicalTestAPI_HostAddress = http://localhost:5012
+
+GET {{TestchnicalTestAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
